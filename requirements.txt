@@ -1,0 +1,5 @@
+gensim
+nltk
+pyttsx3
+SpeechRecognition
+PyAudio
